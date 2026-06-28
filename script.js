@@ -1,0 +1,1 @@
+async function getWeather(){const c=document.getElementById('city').value;const r=await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${c}&appid=${API_KEY}&units=metric`);const d=await r.json();document.getElementById('out').textContent=JSON.stringify(d,null,2);}
